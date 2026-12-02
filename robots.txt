@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dialloconstruction.github.io/Diallo-co-construction/sitemap.xml
